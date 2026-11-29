@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">   
+</head>
+<body>
+    <div class="container">
+    <div class="heading">
+        <p>CURRENCY CONVERTER</p>
+    </div>
+
+    <div class="inputAmount">
+        <p class="amount">Enter amount:</p>
+        <input type="number" class="currencyInput">
+    </div>
+
+    <div class="selectionContainer">
+
+        <div class="fromSelection">
+            <p class="Text">FROM</p>
+            <div class="box">
+            <img src="https://flagsapi.com/US/flat/64.png" alt="image" id="fromImage">
+            <select name="from" class="select" id="fromSelect">
+            </select>  
+            </div>
+        </div>
+
+        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+        <div class="toSelection">
+            <p class="Text">TO</p>
+            <div class="box">
+            <img src="https://flagsapi.com/IN/flat/64.png" alt="image" id="toImage">
+            <select name="to" class="select" id="toSelect">
+            </select> 
+            </div> 
+        </div>
+    </div>
+
+    <div class="resultValue">
+        <p>Have a GOOD day!!!</p>
+    </div>
+
+    <button class="getExchange">Get Exchange Value</button>
+</div>
+
+
+    <script src="country.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

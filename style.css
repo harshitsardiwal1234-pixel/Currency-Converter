@@ -1,0 +1,124 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    width: auto;
+    background-color:lightblue;
+}
+.container
+{
+    background-color:  rgb(222, 240, 246);
+    padding: 40px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 20px;
+    width: 450px;
+}
+.heading
+{
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(28, 17, 19);
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+    border: solid 3.5px black;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.inputAmount p
+{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    padding-top: 10px;
+    font-weight: 600;
+    padding-bottom: 5px;
+}
+
+.currencyInput
+{
+    border: none;
+    outline: none;
+    height: 25px;
+    width: 100%; 
+    border-radius: 5px;  
+}
+
+.Text
+{
+    margin-top: 10px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px; 
+    font-weight: 600;
+}
+.selectionContainer
+{
+    display: flex;
+    justify-content:space-between;
+}
+img
+{
+    height: 40px;
+    padding-left: 5px;
+}
+
+i
+{
+    margin-top: 50px;
+}
+.getExchange
+{
+    height: 40px;
+    width: 100%;
+    margin-top: 30px;
+    border: 0;
+    background-color: rgb(28, 17, 19);
+    color: white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    border: solid 3.5px black;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.box
+{
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    background-color: white;
+    
+}
+.select
+{
+    height: 30px;
+    border: none;
+    background-color: white;
+    outline: none;
+    cursor: pointer;
+    font-weight: 700;
+
+}
+.resultValue
+{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    min-width: 160px;
+    width:fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
